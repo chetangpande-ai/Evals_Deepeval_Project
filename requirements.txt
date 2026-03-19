@@ -1,0 +1,11 @@
+langchain
+langchain-groq
+langchain-community
+deepeval
+chromadb
+openai
+langchain-core
+langchain-text-splitters
+python-dotenv
+langchain-google-genai
+
